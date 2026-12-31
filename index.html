@@ -1,0 +1,214 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            margin: auto;
+            width: 1200px;
+        }
+
+        .container > header {
+            background-color: rgb(228, 228, 228);
+            height: 100px;
+            position: relative;
+        }
+
+        .container > header > .action {
+            right: 10px;
+            top: 40px;
+            position: absolute;
+        }
+
+        .container > nav {
+            background-color: hwb(36 16% 53% / 0.39);
+            height: 60px;
+        }
+
+        .container > nav > ul {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .container > nav > ul > li {
+            list-style: none;
+        }
+
+        .container > nav > ul > li > a {
+            line-height: 1.5cm;
+            text-decoration: none;
+        }
+
+        #data {
+            display: flex;
+            justify-content: space-around;
+            align-items: flex-start;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .product {
+            text-align: center;
+            flex: 1;
+        }
+
+        .product img {
+            max-width: 100%;
+            height: 200px;
+            object-fit: contain;
+        }
+
+        .listproduct h2 {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .product p {
+            font-size: 18px;
+        }
+
+        footer {
+            background-color: #ddd;
+            height: 80px;
+            margin-top: 20px;
+        }
+        .footer>p{
+        font-weight: bold;
+        text-align: center;
+        }
+        main > section > .listproduct > #data
+        {
+        display: grid;
+        grid-template-columns: auto auto auto auto;
+        grid-template-rows: 420px;
+        gap: 20px;
+        text-align: center;
+        }
+        main > section > .listproduct > #data > .product
+        {
+        background-color: rgb(216, 210, 193);
+        border-radius: 30px;
+        border: 2px solid black;
+        }    
+        main > section > div:not(.listproduct) > #data {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 20px;
+        padding: 20px;
+        text-align: center;
+        }
+        main > section > div:not(.listproduct) > #data > .product {
+        background-color: rgb(216, 210, 193);
+        border-radius: 30px;
+        border: 2px solid black;
+        padding: 20px;
+        min-height: 300px;
+        }
+        main > section > div:not(.listproduct) > #data > .product img {
+        max-width: 100%;
+        height: 200px;
+        object-fit: contain;
+        }
+        main > section > div:not(.listproduct) > h2 {
+        text-align: center;
+        margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+
+        <header>
+            <div class="logo">
+                <img src="images 3.jpg" alt="" width="100" height="100">
+            </div>
+
+            <div class="action">
+                Đăng Nhập | Đăng kí
+            </div>
+        </header>
+
+        <nav>
+            <ul>
+                <li><a href="images 5.jpg">Trang chủ</a></li>
+                <li><a href="images 6.jpg">Sản phẩm bán chạy</a></li>
+                <li><a href="images 7.jpg">Sản phẩm giá tốt</a></li>
+                <li><a href="images 4.jpg">Sản phẩm giá rẻ</a></li>
+            </ul>
+        </nav>
+
+        <main>
+            <section>
+                <div class="listproduct">
+                    <h2>SẢN PHẨM BÁN CHẠY</h2>
+                    <div id="data">
+                        <div class="product">
+                            <p><h4>combo1</h4><img src="images 6.jpg" width="180" height="180"><div>299.999đ</div></p>
+                        </div>
+                        <div class="product">
+                            <p><h4>nugget</h4><img src="images 7.jpg" width="200" height="300"><div>69.000đ</div></p>
+                        </div>
+                        <div class="product">
+                            <p><h4>combo2</h4><img src="images 8.jpg" width="200" height="200"><div>80.000đ</div></p>
+                        </div>
+                        <div class="product">
+                            <p><h4>rice</h4><img src="images 9.jpg" width="220" height="180"><div>55.000đ</div></p>
+                        </div>
+                    </div>
+                </div>
+                <div class="listproduct">
+                    <h2>SẢN PHẨM MỚI</h2>
+                    <div id="data">
+                        <div class="product">
+                            <p><img src="images 10.jpg" width="180" height="180"><br>sp1<br></p>
+                        </div>
+                        <div class="product">
+                            <p><img src="images 11.jpg" width="200" height="300"><br>sp2<br></p>
+                        </div>
+                        <div class="product">
+                            <p><img src="images 12.jpg" width="180" height="180"><br>sp1<br></p>
+                        </div>
+                        <div class="product">
+                            <p><img src="images 13.jpg" width="200" height="300"><br>sp2<br></p>
+                        </div>
+                    </div>
+                </div>
+                <div class="listproduct">
+                    <div class="KHUYẾN MÃI">
+                        <h2>KHUYẾN MÃI</h2>
+                        <div id="data">
+                            <div class="product">
+                                <p><img src="images 16.jpg" width="180" height="180"><br>sp1<br></p>
+                            </div>
+                            <div class="product">
+                                <p><img src="images 17.jpg" width="180" height="180"><br>sp1<br></p>
+                            </div>
+                            <div class="product">
+                                <p><img src="images 19.jpg" width="180" height="180"><br>sp1<br></p>
+                            </div>
+                            <div class="product">
+                                <p><img src="images 20.jpg" width="180" height="180"><br>sp1<br></p>
+                            </div>
+                        </div>
+                    </div>
+                    </section>
+                </main>
+                <footer>
+                    <p>LOUIS VUITTON</p>
+                </footer>
+            </div>
+        </body>
+        </html>
